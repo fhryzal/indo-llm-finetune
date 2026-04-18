@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual envs
+venv/
+.venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Checkpoints & data (large)
+checkpoints/
+data/raw/
+data/processed/
+wandb/
+runs/
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+
+# Logs
+*.log
+eval_report.json
